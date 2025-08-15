@@ -1,0 +1,47 @@
+1. Null Noob (The General)
+
+Appearance: A noob with his textures completely replaced by a swirling black void, only his eyes glowing white. His body constantly flickers with “Missing Texture” decals.
+
+Lore: Once a veteran defender like Yellow Shirt Noob, he was infected by the Null Script and became its most loyal commander. Seeks to erase all “outdated” avatars.
+
+Signature Ability: Deletes structures or NPCs by touching them.
+
+2. Brickbreaker Noob (The Siege Unit)
+
+Appearance: Oversized, with jagged red bricks jutting out from his torso. Wields a giant wrecking ball made of loose studs.
+
+Lore: Formerly a builder in Classic Construction Contest, he grew bitter when his creations were downvoted into obscurity. Now he smashes maps apart for fun.
+
+Signature Ability: Shatters map terrain, creating permanent holes.
+
+3. Lagspawn Noob (The Disruptor)
+
+Appearance: Surrounded by a storm of rapidly spawning parts and “Free Model” meshes. Frame rate visibly drops around him.
+
+Lore: Born from an endless loop of cloned parts in an abandoned obby, Lagspawn Noob uses his lag-inducing aura to slow enemies to a crawl.
+
+Signature Ability: Spawns junk objects mid-battle to freeze servers.
+
+4. Exploiter Noob (The Hacker)
+
+Appearance: Wears black clothes with green “admin command” text scrolling over them. Has a dark fedora and sunglasses.
+
+Lore: Not even a true Robloxian — an external script injected into the war as a physical avatar. Known to spawn impossible weapons and cheat death.
+
+Signature Ability: Temporary invincibility and access to “banned gear” like Ban Hammer.
+
+5. Headless Noob (The Enforcer)
+
+Appearance: A headless yellow shirt figure wielding dual Linked Swords. The neck constantly emits a faint red glow.
+
+Lore: Nobody knows if he lost his head in battle or was spawned without one. Silent, merciless, and unstoppable in melee combat.
+
+Signature Ability: Double damage in close quarters.
+
+6. Glitchmask Noob (The Spy)
+
+Appearance: Wears a smiling noob face mask over a corrupted, pixelated body. Occasionally flickers to reveal his true glitchy form.
+
+Lore: Expert infiltrator who poses as friendly noobs before sabotaging from within. Responsible for many surprise defeats in the Robloxian War.
+
+Signature Ability: Can disguise as other noob variants.
